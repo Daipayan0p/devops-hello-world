@@ -33,9 +33,9 @@ jobs:
       - name: Build application
         run: npm run build
 
-      # 5. Build Docker image
+      # 5. Build Docker image using Git commit SHA
       - name: Build Docker image
-        run: docker build -t dpneoigi/devops-hello-world:latest .
+        run: docker build -t dpneoigi/devops-hello-world:${{ github.sha }} .
 
       # 6. Login to Docker Hub
       - name: Login to Docker Hub
@@ -46,4 +46,4 @@ jobs:
 
       # 7. Push Docker image to Docker Hub
       - name: Push Docker image
-        run: docker push dpneoigi/devops-hello-world:latest
+        run: docker push dpneoigi/devops-hello-world:${{ github.sha }}
