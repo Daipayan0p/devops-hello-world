@@ -42,7 +42,7 @@ jobs:
         uses: docker/login-action@v3
         with:
           username: ${{ secrets.DOCKERHUB_USERNAME }}
-          password: ${{ secrets.DOCKERHUB_TOKEN }}
+          password: ${{ secrets.YOUR_DOCKER_HUB_ACCESS_TOKEN }}
 
       # 7. Push Docker image to Docker Hub
       - name: Push Docker image
