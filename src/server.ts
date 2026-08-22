@@ -6,7 +6,7 @@ const PORT = process.env.PORT || 3000;
 
 app.get("/", (req, res) => {
   res.json({
-    message: "Hello from DevOps!"
+    message: "Hello from DevOps! With CI/CD and Docker Hub integration, this is a fully automated deployment pipeline."
   });
 });
 
